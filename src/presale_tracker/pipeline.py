@@ -386,18 +386,21 @@ def estimate(conn, n: int, interval: float, workers: int) -> tuple[float, float,
 
 # --- report -----------------------------------------------------------------
 
-def build_report(conn, out: str | Path, public: bool = False) -> tuple[list[Path], dict]:
+def build_report(conn, out: str | Path, public: bool = False, day: str | None = None) -> tuple[list[Path], dict]:
     """Write the report (aggregate CSVs, charts, the HTML page and its screenshot, the
     integrity section and the day-by-day record). Returns (files, integrity summary); no
     files if there are no snapshots yet. `public=True` writes the version that is safe to
     publish: no theater names or showing ids anywhere, and a "How to read this" section."""
     df = analysis.load_frame(conn)
+    if day:                                                  # a past day: only what was known up to then
+        df = df[df["capture_date"].astype(str) <= day]
     if df.empty:
         return [], {}
     day = str(df["capture_date"].max())                      # the UTC day this report is about
     summary = integrity.summarize(conn, day)
     shown = integrity.public_view(summary) if public else summary
-    files = report.build(df, out, integrity=shown, by_day=integrity.by_day(conn), public=public)
+    days = [r for r in integrity.by_day(conn) if r["day"] <= day]
+    files = report.build(df, out, integrity=shown, by_day=days, public=public)
     return files, summary
 
 

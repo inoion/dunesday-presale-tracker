@@ -1,0 +1,5 @@
+show_date,showings__avengers-doomsday,showings__dune-part-three,seats_total__avengers-doomsday,seats_total__dune-part-three,seats_sold__avengers-doomsday,seats_sold__dune-part-three,sell_through_pct__avengers-doomsday,sell_through_pct__dune-part-three,sold_per_show__avengers-doomsday,sold_per_show__dune-part-three,sold_out_showings__avengers-doomsday,sold_out_showings__dune-part-three,unknown_capacity_showings__avengers-doomsday,unknown_capacity_showings__dune-part-three,seats_sold_ratio,sell_through_gap_pts,sold_per_show_ratio
+2026-12-17,2373.0,702.0,303805.0,106750.0,164906.0,26698.0,54.28,25.01,69.5,38.0,38.0,13.0,28.0,12.0,6.18,29.27,1.83
+2026-12-18,2962.0,1130.0,388280.0,171398.0,147841.0,34776.0,38.08,20.29,49.9,30.8,24.0,21.0,24.0,16.0,4.25,17.79,1.62
+2026-12-19,2914.0,1138.0,384702.0,172573.0,122874.0,35015.0,31.94,20.29,42.2,30.8,21.0,11.0,20.0,7.0,3.51,11.65,1.37
+2026-12-20,2626.0,1064.0,348170.0,160568.0,76593.0,23004.0,22.0,14.33,29.2,21.6,28.0,6.0,28.0,4.0,3.33,7.67,1.35

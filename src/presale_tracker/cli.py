@@ -11,7 +11,7 @@ The single steps are still there:
   presale-tracker plan
   presale-tracker snapshot  [--chain amc] [--limit N] [--resume]
   presale-tracker verify                       # one live check of recent snapshots, now
-  presale-tracker report    [--out reports/latest] [--public]   # --public: safe to publish
+  presale-tracker report    [--out reports/latest] [--public] [--day YYYY-MM-DD]   # --public: safe to publish
 
 `run` and `snapshot` also reread public pages while they go and compare them with
 what was stored (at least 6 rounds per run); turn that off with --no-verify.
@@ -101,7 +101,7 @@ def cmd_plan(args) -> int:
 
 def cmd_report(args) -> int:
     dbp = args.db or default_db()
-    files, _ = pipeline.build_report(db.connect(dbp), args.out, public=args.public)
+    files, _ = pipeline.build_report(db.connect(dbp), args.out, public=args.public, day=args.day)
     if not files:
         log.error("no snapshots in %s yet", dbp)
         return 1
@@ -174,6 +174,7 @@ def build_parser() -> argparse.ArgumentParser:
     rep.add_argument("--public", action="store_true",
                      help="the version that is safe to publish: no theater names or showing ids, plus a "
                           "'How to read this' section")
+    rep.add_argument("--day", help="build the report as of this UTC day (YYYY-MM-DD) instead of the latest")
     rep.set_defaults(func=cmd_report)
     return ap
 

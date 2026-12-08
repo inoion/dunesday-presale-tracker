@@ -1,0 +1,66 @@
+{
+  "day": "2026-12-05",
+  "runs": [
+    {
+      "run_id": "2026-12-05T00:15:07+00:00",
+      "planned": 15048,
+      "ok": 15048,
+      "failed": 0,
+      "requests": 15222,
+      "target_rounds": 6,
+      "rounds": 9,
+      "stopped": null
+    }
+  ],
+  "verification": {
+    "rounds": 9,
+    "checks": 74,
+    "compared": 73,
+    "ok": 73,
+    "warn": 0,
+    "fail": 0,
+    "error": 1,
+    "agree_pct": 100.0,
+    "by_kind": {
+      "recent": 27,
+      "sample": 27,
+      "soldout": 8,
+      "suspect": 12
+    },
+    "rechecks": 0,
+    "recent_checks": 27,
+    "recent_median_abs_sold_diff": 0,
+    "recent_max_abs_sold_diff": 0
+  },
+  "corrections": {
+    "quarantined_by_verification": 0,
+    "quarantined_by_audit": 0,
+    "recaptured": 0,
+    "live_outlier": 0,
+    "unstable": 0,
+    "unresolved": 0
+  },
+  "snapshots": {
+    "total": 15047,
+    "flagged": 13,
+    "flags": {
+      "capacity_changed": 1,
+      "sold_dropped": 1,
+      "sold_out_jump": 11
+    },
+    "sold_out": 162,
+    "unknown_capacity": 139,
+    "before_verification": 0
+  },
+  "excluded": {
+    "private_rentals": 8
+  },
+  "events": [],
+  "verdict": "PASS",
+  "reasons": [],
+  "notes": [
+    "13 snapshot(s) flagged on capture (capacity_changed 1, sold_dropped 1, sold_out_jump 11)",
+    "8 private-theatre-rental listing(s) left out: they are rooms booked out, not seats on sale"
+  ],
+  "events_withheld": 1
+}

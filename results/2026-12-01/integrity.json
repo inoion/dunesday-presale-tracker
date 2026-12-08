@@ -1,0 +1,45 @@
+{
+  "day": "2026-12-01",
+  "runs": [],
+  "verification": {
+    "rounds": 0,
+    "checks": 0,
+    "compared": 0,
+    "ok": 0,
+    "warn": 0,
+    "fail": 0,
+    "error": 0,
+    "agree_pct": null,
+    "by_kind": {},
+    "rechecks": 0,
+    "recent_checks": 0,
+    "recent_median_abs_sold_diff": null,
+    "recent_max_abs_sold_diff": null
+  },
+  "corrections": {
+    "quarantined_by_verification": 0,
+    "quarantined_by_audit": 0,
+    "recaptured": 0,
+    "live_outlier": 0,
+    "unstable": 0,
+    "unresolved": 0
+  },
+  "snapshots": {
+    "total": 6465,
+    "flagged": 0,
+    "flags": {},
+    "sold_out": 71,
+    "unknown_capacity": 71,
+    "before_verification": 0
+  },
+  "excluded": {
+    "private_rentals": 8
+  },
+  "events": [],
+  "verdict": "NOT VERIFIED",
+  "reasons": [
+    "no run with live verification recorded for this day"
+  ],
+  "notes": [],
+  "events_withheld": 0
+}

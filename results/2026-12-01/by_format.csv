@@ -1,0 +1,6 @@
+fmt_group,film,showings,seats_total,seats_sold,avg_price,sold_out_showings,unknown_capacity_showings,sell_through_pct,sold_per_show
+imax,dune-part-three,474,120530,51321,24.826582278481013,17,17,42.58,108.3
+premium,avengers-doomsday,1127,228252,143041,23.03608695652174,36,36,62.67,126.9
+premium,dune-part-three,406,77056,12399,19.642413793103447,0,0,16.09,30.5
+standard,avengers-doomsday,3365,408783,125689,19.68801485884101,4,4,30.75,37.4
+standard,dune-part-three,1022,105100,6497,17.916898238747553,14,14,6.18,6.4

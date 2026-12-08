@@ -1,0 +1,17 @@
+{
+  "theaters": 52,
+  "matched_theaters": 52,
+  "showings": 6465,
+  "sold_out_showings": 71,
+  "unknown_capacity_showings": 71,
+  "snapshots": 6465,
+  "first_capture": "2026-12-01",
+  "last_capture": "2026-12-01",
+  "integrity": {
+    "verdict": "NOT VERIFIED",
+    "live_checks": 0,
+    "rounds": 0,
+    "agree_pct": null,
+    "quarantined": 0
+  }
+}
