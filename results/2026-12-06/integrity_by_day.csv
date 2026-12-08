@@ -1,0 +1,7 @@
+day,verdict,runs,snapshots,live_checks,agree_pct,rounds,flagged,left_out,stored_before_checks,reasons
+2026-12-01,NOT VERIFIED,0,6465,0,,0,0,0,0,no run with live verification recorded for this day
+2026-12-02,NOT VERIFIED,0,13059,0,,0,0,3,0,no run with live verification recorded for this day
+2026-12-03,NOT VERIFIED,0,13109,0,,0,0,0,0,no run with live verification recorded for this day
+2026-12-04,PASS,1,15048,63,100.0,9,8,0,988,
+2026-12-05,PASS,1,15047,74,100.0,9,13,1,0,
+2026-12-06,PASS,1,15048,62,100.0,9,2,0,0,

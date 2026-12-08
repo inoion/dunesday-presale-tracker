@@ -1,0 +1,65 @@
+{
+  "day": "2026-12-06",
+  "runs": [
+    {
+      "run_id": "2026-12-06T00:15:08+00:00",
+      "planned": 15048,
+      "ok": 15048,
+      "failed": 0,
+      "requests": 15146,
+      "target_rounds": 6,
+      "rounds": 9,
+      "stopped": null
+    }
+  ],
+  "verification": {
+    "rounds": 9,
+    "checks": 62,
+    "compared": 62,
+    "ok": 62,
+    "warn": 0,
+    "fail": 0,
+    "error": 0,
+    "agree_pct": 100.0,
+    "by_kind": {
+      "recent": 27,
+      "sample": 27,
+      "soldout": 8
+    },
+    "rechecks": 0,
+    "recent_checks": 27,
+    "recent_median_abs_sold_diff": 0,
+    "recent_max_abs_sold_diff": 0
+  },
+  "corrections": {
+    "quarantined_by_verification": 0,
+    "quarantined_by_audit": 1,
+    "recaptured": 0,
+    "live_outlier": 0,
+    "unstable": 0,
+    "unresolved": 0
+  },
+  "snapshots": {
+    "total": 15048,
+    "flagged": 2,
+    "flags": {
+      "capacity_changed": 1,
+      "sold_dropped": 1
+    },
+    "sold_out": 161,
+    "unknown_capacity": 138,
+    "before_verification": 0
+  },
+  "excluded": {
+    "private_rentals": 8
+  },
+  "events": [],
+  "verdict": "PASS",
+  "reasons": [],
+  "notes": [
+    "1 sold-out read(s) contradicted by the next read: quarantined",
+    "2 snapshot(s) flagged on capture (capacity_changed 1, sold_dropped 1)",
+    "8 private-theatre-rental listing(s) left out: they are rooms booked out, not seats on sale"
+  ],
+  "events_withheld": 0
+}

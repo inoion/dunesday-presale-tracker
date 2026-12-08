@@ -1,0 +1,11 @@
+country,city,showings__avengers-doomsday,showings__dune-part-three,seats_total__avengers-doomsday,seats_total__dune-part-three,seats_sold__avengers-doomsday,seats_sold__dune-part-three,sell_through_pct__avengers-doomsday,sell_through_pct__dune-part-three,sold_per_show__avengers-doomsday,sold_per_show__dune-part-three,sold_out_showings__avengers-doomsday,sold_out_showings__dune-part-three,unknown_capacity_showings__avengers-doomsday,unknown_capacity_showings__dune-part-three,seats_sold_ratio,sell_through_gap_pts,sold_per_show_ratio
+US,Atlanta,1148.0,428.0,136776.0,54839.0,60583.0,12169.0,44.29,22.19,52.8,28.4,72.0,0.0,65.0,0.0,4.98,22.1,1.86
+US,Chicago,1007.0,378.0,116819.0,53718.0,46261.0,11160.0,39.6,20.78,45.9,29.5,2.0,4.0,2.0,4.0,4.15,18.82,1.56
+US,Dallas-Fort Worth,1251.0,462.0,183459.0,87690.0,56070.0,15286.0,30.56,17.43,44.8,33.1,21.0,0.0,20.0,0.0,3.67,13.13,1.35
+US,Denver,1311.0,472.0,139289.0,69407.0,46862.0,13956.0,33.64,20.11,35.7,29.6,0.0,1.0,0.0,1.0,3.36,13.53,1.21
+US,Houston,1624.0,490.0,223863.0,70471.0,58208.0,8686.0,26.0,12.33,35.8,17.7,5.0,5.0,4.0,5.0,6.7,13.67,2.02
+US,Kansas City,1135.0,411.0,151667.0,58678.0,34975.0,8223.0,23.06,14.01,30.8,20.0,0.0,1.0,0.0,1.0,4.25,9.05,1.54
+US,Los Angeles,820.0,342.0,125587.0,52336.0,73342.0,16837.0,58.4,32.17,89.4,49.2,7.0,11.0,1.0,11.0,4.36,26.23,1.82
+US,New York,1134.0,364.0,144777.0,56279.0,86173.0,22605.0,59.52,40.17,76.0,62.1,9.0,15.0,4.0,8.0,3.81,19.35,1.22
+US,Phoenix,1021.0,482.0,131186.0,71400.0,47565.0,7388.0,36.26,10.35,46.6,15.3,1.0,0.0,0.0,0.0,6.44,25.91,3.05
+US,San Francisco Bay Area,427.0,208.0,72143.0,37034.0,31672.0,10856.0,43.9,29.31,74.2,52.2,1.0,10.0,1.0,6.0,2.92,14.59,1.42

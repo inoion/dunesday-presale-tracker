@@ -1,0 +1,6 @@
+{"showings": [
+ {"showing_id": "T1-AD-1", "film": "avengers-doomsday", "starts_at": "2026-12-18T19:00", "fmt": "premium", "seats_total": 300, "seats_sold": 240, "price_min": 21.5, "price_max": 23.5, "currency": "USD"},
+ {"showing_id": "T1-AD-2", "film": "avengers-doomsday", "starts_at": "2026-12-18T22:00", "fmt": "standard", "seats_total": 200, "seats_sold": 100, "price_min": 15.0, "price_max": 15.0, "currency": "USD"},
+ {"showing_id": "T1-DU-1", "film": "dune-part-three", "starts_at": "2026-12-18T19:30", "fmt": "imax", "seats_total": 400, "seats_sold": 200, "price_min": 24.0, "price_max": 26.0, "currency": "USD"},
+ {"showing_id": "T1-DU-X", "film": "dune-part-three", "starts_at": "2026-12-25T19:30", "fmt": "imax", "seats_total": 400, "seats_sold": 10, "currency": "USD"}
+]}

@@ -1,0 +1,94 @@
+chain,theater_id,name,city,country
+amc,los-angeles/amc-anaheim-gardenwalk-6,AMC Anaheim Gardenwalk 6,Los Angeles,US
+amc,los-angeles/amc-marina-pacifica-12,AMC Marina Pacifica 12,Los Angeles,US
+amc,los-angeles/amc-porter-ranch-9,AMC Porter Ranch 9,Los Angeles,US
+amc,los-angeles/amc-santa-monica-7,AMC Santa Monica 7,Los Angeles,US
+amc,los-angeles/amc-montebello-10,AMC Montebello 10,Los Angeles,US
+amc,los-angeles/amc-burbank-16,AMC Burbank 16,Los Angeles,US
+amc,los-angeles/amc-santa-anita-16,AMC Santa Anita 16,Los Angeles,US
+amc,los-angeles/amc-topanga-12,AMC Topanga 12,Los Angeles,US
+amc,los-angeles/amc-burbank-town-center-8,AMC Burbank Town Center 8,Los Angeles,US
+amc,los-angeles/amc-victoria-gardens-12,AMC Victoria Gardens 12,Los Angeles,US
+amc,chicago/amc-evanston-12,AMC Evanston 12,Chicago,US
+amc,chicago/amc-oakbrook-center-4,AMC Oakbrook Center 4,Chicago,US
+amc,chicago/amc-newcity-14,AMC Newcity 14,Chicago,US
+amc,chicago/amc-oakbrook-center-12,AMC Oakbrook Center 12,Chicago,US
+amc,chicago/amc-river-east-21,AMC River East 21,Chicago,US
+amc,chicago/amc-south-barrington-24,AMC South Barrington 24,Chicago,US
+amc,chicago/amc-roosevelt-collection-16,AMC Roosevelt Collection 16,Chicago,US
+amc,chicago/amc-norridge-6,AMC Norridge 6,Chicago,US
+amc,chicago/amc-dine-in-block-37,AMC DINE-IN Block 37,Chicago,US
+amc,chicago/amc-randhurst-12,AMC Randhurst 12,Chicago,US
+amc,dallas-ft-worth/amc-grapevine-mills-24,AMC Grapevine Mills 24,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-palace-9,AMC Palace 9,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-highland-village-12,AMC Highland Village 12,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-eastchase-9,AMC Eastchase 9,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-the-parks-at-arlington-18,AMC The Parks At Arlington 18,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-northpark-15,AMC Northpark 15,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-village-on-the-parkway-9,AMC Village On The Parkway 9,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-burleson-14,AMC Burleson 14,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-dine-in-clearfork-8,AMC DINE-IN Clearfork 8,Dallas-Fort Worth,US
+amc,dallas-ft-worth/amc-stonebriar-24,AMC Stonebriar 24,Dallas-Fort Worth,US
+amc,atlanta/amc-madison-yards-8,AMC Madison Yards 8,Atlanta,US
+amc,atlanta/amc-colonial-18,AMC Colonial 18,Atlanta,US
+amc,atlanta/amc-lulah-hills-11,AMC Lulah Hills 11,Atlanta,US
+amc,atlanta/amc-phipps-plaza-14,AMC Phipps Plaza 14,Atlanta,US
+amc,atlanta/amc-sugarloaf-mills-18,AMC Sugarloaf Mills 18,Atlanta,US
+amc,atlanta/amc-avenue-forsyth-12,AMC Avenue Forsyth 12,Atlanta,US
+amc,atlanta/amc-barrett-commons-14,AMC Barrett Commons 14,Atlanta,US
+amc,atlanta/amc-north-point-mall-12,AMC North Point Mall 12,Atlanta,US
+amc,atlanta/amc-parkway-pointe-15,AMC Parkway Pointe 15,Atlanta,US
+amc,atlanta/amc-southlake-24,AMC Southlake 24,Atlanta,US
+amc,houston/amc-first-colony-24,AMC First Colony 24,Houston,US
+amc,houston/amc-willowbrook-24,AMC Willowbrook 24,Houston,US
+amc,houston/amc-katy-mills-20,AMC Katy Mills 20,Houston,US
+amc,houston/amc-spring-10,AMC Spring 10,Houston,US
+amc,houston/amc-houston-8,AMC Houston 8,Houston,US
+amc,houston/amc-classic-brazos-mall-14,AMC Classic Brazos Mall 14,Houston,US
+amc,houston/amc-deerbrook-24,AMC Deerbrook 24,Houston,US
+amc,houston/amc-fountains-18,AMC Fountains 18,Houston,US
+amc,houston/amc-metropark-square-10,AMC Metropark Square 10,Houston,US
+amc,houston/amc-gulf-pointe-30,AMC Gulf Pointe 30,Houston,US
+amc,new-york-city/amc-lincoln-square-13,AMC Lincoln Square 13,New York,US
+amc,new-york-city/amc-empire-25,AMC Empire 25,New York,US
+amc,new-york-city/amc-bay-plaza-cinema-13,AMC Bay Plaza Cinema 13,New York,US
+amc,new-york-city/amc-staten-island-11,AMC Staten Island 11,New York,US
+amc,new-york-city/amc-huntington-square-12,AMC Huntington Square 12,New York,US
+amc,new-york-city/amc-glen-cove-6,AMC Glen Cove 6,New York,US
+amc,new-york-city/amc-marquis-16,AMC Marquis 16,New York,US
+amc,new-york-city/amc-landmark-8,AMC Landmark 8,New York,US
+amc,new-york-city/amc-sono-8,AMC Sono 8,New York,US
+amc,new-york-city/amc-majestic-6,AMC Majestic 6,New York,US
+amc,new-york-city/amc-royale-6,AMC Royale 6,New York,US
+amc,san-francisco/amc-metreon-16,AMC Metreon 16,San Francisco Bay Area,US
+amc,san-francisco/amc-kabuki-8,AMC Kabuki 8,San Francisco Bay Area,US
+amc,san-francisco/amc-sunnyvale-12,AMC Sunnyvale 12,San Francisco Bay Area,US
+amc,san-francisco/amc-newpark-12,AMC Newpark 12,San Francisco Bay Area,US
+amc,san-francisco/amc-manteca-16,AMC Manteca 16,San Francisco Bay Area,US
+amc,denver/amc-9-co-10,AMC 9 CO 10,Denver,US
+amc,denver/amc-highlands-ranch-24,AMC Highlands Ranch 24,Denver,US
+amc,denver/amc-westminster-promenade-24,AMC Westminster Promenade 24,Denver,US
+amc,denver/amc-flatiron-crossing-14,AMC Flatiron Crossing 14,Denver,US
+amc,denver/amc-arapahoe-crossing-16,AMC Arapahoe Crossing 16,Denver,US
+amc,denver/amc-southlands-16,AMC Southlands 16,Denver,US
+amc,denver/amc-orchard-12,AMC Orchard 12,Denver,US
+amc,denver/amc-castle-rock-12,AMC Castle Rock 12,Denver,US
+amc,denver/amc-brighton-12,AMC Brighton 12,Denver,US
+amc,denver/amc-fort-collins-10,AMC Fort Collins 10,Denver,US
+amc,phoenix/amc-arizona-center-24,AMC Arizona Center 24,Phoenix,US
+amc,phoenix/amc-desert-ridge-18,AMC Desert Ridge 18,Phoenix,US
+amc,phoenix/amc-westgate-20,AMC Westgate 20,Phoenix,US
+amc,phoenix/amc-ahwatukee-24,AMC Ahwatukee 24,Phoenix,US
+amc,phoenix/amc-mesa-grand-14,AMC Mesa Grand 14,Phoenix,US
+amc,phoenix/amc-deer-valley-17,AMC Deer Valley 17,Phoenix,US
+amc,phoenix/amc-arrowhead-14,AMC Arrowhead 14,Phoenix,US
+amc,phoenix/amc-centerpoint-11,AMC Centerpoint 11,Phoenix,US
+amc,phoenix/amc-superstition-east-12,AMC Superstition East 12,Phoenix,US
+amc,phoenix/amc-dine-in-esplanade-14,AMC DINE-IN Esplanade 14,Phoenix,US
+amc,kansas-city/amc-barrywoods-24,AMC Barrywoods 24,Kansas City,US
+amc,kansas-city/amc-independence-commons-20,AMC Independence Commons 20,Kansas City,US
+amc,kansas-city/amc-prairiefire-17,AMC Prairiefire 17,Kansas City,US
+amc,kansas-city/amc-town-center-20,AMC Town Center 20,Kansas City,US
+amc,kansas-city/amc-studio-28,AMC Studio 28,Kansas City,US
+amc,kansas-city/amc-legends-14,AMC Legends 14,Kansas City,US
+amc,kansas-city/amc-ward-parkway-14,AMC Ward Parkway 14,Kansas City,US

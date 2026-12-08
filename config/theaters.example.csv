@@ -1,0 +1,8 @@
+chain,theater_id,name,city,country
+# Replace with real chain IDs. One row per cinema in the sample.
+amc,REPLACE_ME,AMC Example 24,New York,US
+regal,REPLACE_ME,Regal Example,Los Angeles,US
+cinemark,REPLACE_ME,Cinemark Example,Dallas,US
+odeon,REPLACE_ME,ODEON Example,London,UK
+cineworld,REPLACE_ME,Cineworld Example,Manchester,UK
+vue,REPLACE_ME,Vue Example,Birmingham,UK
